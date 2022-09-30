@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "mood": "curious",
+    "location": "Montreal rooftop",
+    "tools": ["phone", "camera"],
+    "idea": "Map the city hues into data stories for a daily log",
+    "notes": "The blue alley looked like a future subway mural."
+  },
+  {
+    "id": 2,
+    "mood": "focused",
+    "location": "home studio",
+    "tools": ["journal", "terminal"],
+    "idea": "Build a CLI that picks two prompts from different fragments",
+    "notes": "Could pair a toolkit mention with a location vibe."
+  }
+]
